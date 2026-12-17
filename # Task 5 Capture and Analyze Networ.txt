@@ -1,0 +1,52 @@
+# Task 5: Capture and Analyze Network Traffic Using Wireshark
+
+## 1. Objective
+To capture live network packets and identify different network protocols using Wireshark.
+
+## 2. Tools Used
+- Wireshark
+- Windows Command Prompt
+- Google Chrome
+
+## 3. Procedure
+1. Opened Wireshark on a Windows laptop.
+2. Selected the active network interface.
+3. Started capturing live network traffic.
+4. Generated traffic by visiting websites and executing DNS lookup and ping commands.
+5. Stopped the packet capture.
+6. Applied display filters to identify different protocols.
+7. Analyzed packet details, including source IP, destination IP, and packet information.
+8. Saved the packet capture file.
+
+## 4. Protocols Identified
+
+### DNS
+DNS translates domain names into IP addresses. DNS queries and responses were examined.
+
+### TCP
+TCP provides reliable communication between devices. TCP packets were examined.
+
+### UDP
+UDP provides connectionless communication. UDP packets were examined.
+
+### ICMP
+ICMP is used for network diagnostics. Ping traffic was examined.
+
+### TLS
+TLS provides encryption for network communication. HTTPS-related TLS traffic was examined.
+
+Note: Include only protocols actually observed in the capture.
+
+## 5. Findings
+- Captured live network traffic using Wireshark.
+- Used display filters to identify network protocols.
+- Examined packet information and communication details.
+- Observed network traffic generated through website visits and command-line tests.
+
+## 6. Conclusion
+This task provided practical experience in network packet capture and protocol analysis using Wireshark. I learned how to capture network traffic, apply display filters, identify protocols, and examine packet details.
+
+## 7. Deliverables
+- network_traffic_capture.pcap
+- README.md
+- Screenshots of the Wireshark analysis (where available)
